@@ -1,4 +1,4 @@
-# Secret AI Keyboard
+# XavierLand
 
 Papan ketik (keyboard) Android **native** yang punya asisten AI rahasia. Semua fitur dibangun di atas **Enrai API** (`https://enrai.web.id/v1`) — tidak ada penyedia AI lain.
 

@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SecretAIKeyboard"
+rootProject.name = "XavierLand"
 include(":app")
